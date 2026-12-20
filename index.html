@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moriá em dados — simulação</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#F6F0E4;color:#3b2418}
+header{background:#C0673D;color:#F6F0E4;padding:28px 20px}
+.badge{display:inline-block;background:#F6F0E4;color:#C0673D;padding:4px 10px;border-radius:20px;font-weight:bold}
+main{max-width:980px;margin:auto;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:#fff8ee;border:1px solid #e5cdb8;border-radius:16px;padding:16px}
+.card b{font-size:28px;color:#C0673D;display:block}
+.bar{height:22px;background:#C0673D;border-radius:6px;margin:4px 0 12px}
+small{opacity:.75}
+</style></head><body>
+<header><span class="badge">DADOS SIMULADOS PARA ESTUDO</span>
+<h1>Eu simulei 6 meses da Moriá</h1>
+<p>Eu fiz esse painel para aprender a analisar minha doceria como se ela já tivesse muitos clientes. Nada aqui é venda real: eu usei meus preços reais, minhas fornadas de terça e sexta e inventei os pedidos com uma semente fixa.</p></header>
+<main>
+<div class="cards">
+<div class="card"><b>973</b>pedidos simulados</div>
+<div class="card"><b>R$ 45,76</b>ticket médio simulado</div>
+<div class="card"><b>55,2%</b>recompra simulada</div>
+<div class="card"><b>52</b>fornadas ter/sex</div>
+<div class="card"><b>R$ 44.521</b>receita simulada em 6 meses</div>
+<div class="card"><b>69,2%</b>margem bruta estimada*</div>
+</div>
+<p><small>*Margem bruta estimada antes da minha mão de obra, com custos de estudo.</small></p>
+<h2>Receita simulada por mês</h2>
+<div id="meses"></div>
+<h2>O que eu aprendi simulando</h2>
+<ul>
+<li>Meu Kit 4 puxa a receita mesmo vendendo menos unidades que o Intenso.</li>
+<li>Sexta vende mais que terça na simulação: 533 x 440 pedidos.</li>
+<li>Americana é meu canal maior, KaBuM! é meu canal de colegas: 674 x 299 pedidos.</li>
+<li>Se a recompra passar de metade, minha fornada fica previsível.</li>
+</ul>
+</main>
+<script>
+const meses=[["jul",3692],["ago",5172],["set",6559],["out",8479],["nov",8393],["dez",12226]];
+const max=Math.max(...meses.map(m=>m[1]));
+document.getElementById('meses').innerHTML=meses.map(([m,v])=>`${m} — R$ ${v.toLocaleString('pt-BR')}<div class="bar" style="width:${100*v/max}%"></div>`).join('');
+</script></body></html>
