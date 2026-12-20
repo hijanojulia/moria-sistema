@@ -1,0 +1,1448 @@
+pedido_id,data,produto_id,produto,quantidade,preco_unitario,receita,custo_estimado,simulado
+P00001,2026-07-03,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00002,2026-07-03,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00003,2026-07-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00004,2026-07-03,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00004,2026-07-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00005,2026-07-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00005,2026-07-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00006,2026-07-03,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00006,2026-07-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00006,2026-07-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00007,2026-07-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00008,2026-07-03,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00008,2026-07-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00008,2026-07-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00009,2026-07-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00009,2026-07-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00010,2026-07-07,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00010,2026-07-07,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00010,2026-07-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00011,2026-07-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00011,2026-07-07,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00012,2026-07-07,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00013,2026-07-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00013,2026-07-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00013,2026-07-07,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00014,2026-07-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00015,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00015,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00016,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00017,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00017,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00018,2026-07-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00019,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00019,2026-07-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00019,2026-07-10,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00020,2026-07-10,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00021,2026-07-10,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00022,2026-07-10,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00023,2026-07-10,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00024,2026-07-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00025,2026-07-14,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00026,2026-07-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00027,2026-07-14,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00028,2026-07-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00029,2026-07-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00030,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00030,2026-07-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00031,2026-07-17,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00032,2026-07-17,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00032,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00033,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00034,2026-07-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00034,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00034,2026-07-17,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00035,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00035,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00035,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00036,2026-07-17,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00036,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00037,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00038,2026-07-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00039,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00040,2026-07-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00041,2026-07-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00042,2026-07-21,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00043,2026-07-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00043,2026-07-21,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00044,2026-07-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00045,2026-07-21,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00045,2026-07-21,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00045,2026-07-21,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00046,2026-07-24,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00047,2026-07-24,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00048,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00049,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00050,2026-07-24,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00051,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00052,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00053,2026-07-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00053,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00054,2026-07-24,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00055,2026-07-24,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00055,2026-07-24,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00055,2026-07-24,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00056,2026-07-24,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00056,2026-07-24,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00056,2026-07-24,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00057,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00057,2026-07-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00057,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00058,2026-07-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00058,2026-07-24,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00059,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00060,2026-07-28,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00061,2026-07-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00061,2026-07-28,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00062,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00062,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00063,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00064,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00065,2026-07-28,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00065,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00066,2026-07-28,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00067,2026-07-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00068,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00068,2026-07-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00069,2026-07-28,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00070,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00070,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00071,2026-07-31,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00071,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00071,2026-07-31,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00072,2026-07-31,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00073,2026-07-31,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00073,2026-07-31,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00074,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00075,2026-07-31,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00075,2026-07-31,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00076,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00077,2026-07-31,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00077,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00078,2026-07-31,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00078,2026-07-31,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00078,2026-07-31,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00079,2026-07-31,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00079,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00080,2026-07-31,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00081,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00081,2026-07-31,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00082,2026-08-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00083,2026-08-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00084,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00085,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00086,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00087,2026-08-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00088,2026-08-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00089,2026-08-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00089,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00090,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00091,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00092,2026-08-04,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00092,2026-08-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00092,2026-08-04,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00093,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00093,2026-08-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00093,2026-08-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00094,2026-08-04,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00094,2026-08-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00095,2026-08-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00096,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00097,2026-08-07,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00098,2026-08-07,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00099,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00100,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00101,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00101,2026-08-07,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00102,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00103,2026-08-07,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00104,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00104,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00105,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00106,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00107,2026-08-07,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00108,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00109,2026-08-07,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00109,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00110,2026-08-07,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00110,2026-08-07,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00111,2026-08-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00111,2026-08-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00112,2026-08-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00113,2026-08-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00113,2026-08-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00114,2026-08-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00115,2026-08-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00116,2026-08-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00116,2026-08-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00117,2026-08-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00117,2026-08-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00118,2026-08-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00118,2026-08-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00119,2026-08-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00119,2026-08-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00120,2026-08-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00121,2026-08-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00122,2026-08-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00123,2026-08-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00124,2026-08-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00125,2026-08-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00126,2026-08-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00127,2026-08-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00128,2026-08-14,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00128,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00129,2026-08-14,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00130,2026-08-14,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00130,2026-08-14,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00131,2026-08-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00131,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00132,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00133,2026-08-14,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00134,2026-08-14,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00135,2026-08-14,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00135,2026-08-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00135,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00136,2026-08-14,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00136,2026-08-14,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00137,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00137,2026-08-14,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00137,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00138,2026-08-14,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00139,2026-08-14,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00140,2026-08-14,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00141,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00141,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00142,2026-08-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00143,2026-08-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00144,2026-08-18,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00145,2026-08-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00146,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00147,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00147,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00147,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00148,2026-08-18,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00149,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00150,2026-08-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00151,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00151,2026-08-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00152,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00153,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00153,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00153,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00154,2026-08-18,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00154,2026-08-18,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00155,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00156,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00157,2026-08-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00157,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00158,2026-08-18,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00158,2026-08-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00159,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00160,2026-08-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00161,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00161,2026-08-21,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00162,2026-08-21,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00162,2026-08-21,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00163,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00164,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00164,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00165,2026-08-21,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00165,2026-08-21,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00166,2026-08-21,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00167,2026-08-21,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00167,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00168,2026-08-21,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00169,2026-08-21,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00170,2026-08-21,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00171,2026-08-21,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00172,2026-08-21,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00173,2026-08-21,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00174,2026-08-21,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00175,2026-08-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00176,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00177,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00178,2026-08-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00178,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00179,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00179,2026-08-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00180,2026-08-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00180,2026-08-25,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00181,2026-08-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00182,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00182,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00183,2026-08-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00184,2026-08-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00184,2026-08-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00184,2026-08-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00185,2026-08-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00186,2026-08-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00186,2026-08-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00187,2026-08-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00187,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00188,2026-08-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00189,2026-08-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00189,2026-08-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00190,2026-08-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00191,2026-08-28,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00192,2026-08-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00193,2026-08-28,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00193,2026-08-28,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00194,2026-08-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00195,2026-08-28,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00195,2026-08-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00196,2026-08-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00197,2026-08-28,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00198,2026-08-28,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00199,2026-08-28,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00200,2026-08-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00200,2026-08-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00200,2026-08-28,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00201,2026-08-28,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00202,2026-08-28,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00203,2026-08-28,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00204,2026-09-01,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00204,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00205,2026-09-01,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00205,2026-09-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00206,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00207,2026-09-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00208,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00208,2026-09-01,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00209,2026-09-01,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00210,2026-09-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00211,2026-09-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00211,2026-09-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00212,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00212,2026-09-01,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00212,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00213,2026-09-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00213,2026-09-01,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00213,2026-09-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00214,2026-09-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00214,2026-09-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00215,2026-09-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00216,2026-09-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00217,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00218,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00218,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00219,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00220,2026-09-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00220,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00221,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00222,2026-09-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00223,2026-09-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00224,2026-09-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00224,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00225,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00226,2026-09-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00227,2026-09-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00227,2026-09-04,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00228,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00229,2026-09-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00229,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00229,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00230,2026-09-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00231,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00231,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00232,2026-09-04,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00233,2026-09-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00233,2026-09-04,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00234,2026-09-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00234,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00235,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00236,2026-09-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00237,2026-09-08,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00238,2026-09-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00238,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00239,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00239,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00240,2026-09-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00240,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00240,2026-09-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00241,2026-09-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00241,2026-09-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00242,2026-09-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00243,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00244,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00244,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00244,2026-09-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00245,2026-09-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00246,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00246,2026-09-08,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00247,2026-09-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00248,2026-09-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00249,2026-09-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00250,2026-09-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00250,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00251,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00252,2026-09-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00252,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00253,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00254,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00255,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00256,2026-09-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00257,2026-09-11,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00258,2026-09-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00259,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00259,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00260,2026-09-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00261,2026-09-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00262,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00263,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00264,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00265,2026-09-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00266,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00266,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00266,2026-09-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00267,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00268,2026-09-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00269,2026-09-11,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00270,2026-09-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00271,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00272,2026-09-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00273,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00273,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00273,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00274,2026-09-15,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00275,2026-09-15,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00276,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00277,2026-09-15,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00277,2026-09-15,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00278,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00278,2026-09-15,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00278,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00279,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00280,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00281,2026-09-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00282,2026-09-15,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00283,2026-09-15,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00284,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00284,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00284,2026-09-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00285,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00286,2026-09-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00287,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00288,2026-09-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00289,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00290,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00290,2026-09-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00291,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00291,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00292,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00292,2026-09-18,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00292,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00293,2026-09-18,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00294,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00295,2026-09-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00296,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00297,2026-09-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00297,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00298,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00298,2026-09-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00299,2026-09-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00300,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00301,2026-09-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00301,2026-09-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00302,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00302,2026-09-22,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00302,2026-09-22,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00303,2026-09-22,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00303,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00303,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00304,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00305,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00306,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00307,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00308,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00308,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00309,2026-09-22,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00309,2026-09-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00310,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00310,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00311,2026-09-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00311,2026-09-22,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00312,2026-09-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00313,2026-09-22,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00314,2026-09-25,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00314,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00315,2026-09-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00316,2026-09-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00317,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00317,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00318,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00318,2026-09-25,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00318,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00319,2026-09-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00320,2026-09-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00321,2026-09-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00322,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00322,2026-09-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00323,2026-09-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00324,2026-09-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00324,2026-09-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00325,2026-09-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00326,2026-09-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00327,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00328,2026-09-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00329,2026-09-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00330,2026-09-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00331,2026-09-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00331,2026-09-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00331,2026-09-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00332,2026-09-29,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00333,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00334,2026-09-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00335,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00335,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00335,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00336,2026-09-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00337,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00338,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00339,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00340,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00341,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00342,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00342,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00342,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00343,2026-09-29,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00343,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00344,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00345,2026-09-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00346,2026-09-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00347,2026-09-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00347,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00348,2026-09-29,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00349,2026-09-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00350,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00351,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00352,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00353,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00353,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00354,2026-10-02,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00354,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00355,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00356,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00357,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00358,2026-10-02,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00359,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00360,2026-10-02,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00361,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00362,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00363,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00363,2026-10-02,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00364,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00365,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00366,2026-10-02,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00367,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00367,2026-10-02,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00367,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00368,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00369,2026-10-02,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00370,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00371,2026-10-02,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00371,2026-10-02,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00371,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00372,2026-10-02,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00373,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00374,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00375,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00375,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00375,2026-10-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00376,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00377,2026-10-06,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00378,2026-10-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00378,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00378,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00379,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00380,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00381,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00382,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00382,2026-10-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00383,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00384,2026-10-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00385,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00385,2026-10-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00386,2026-10-06,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00387,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00388,2026-10-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00389,2026-10-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00389,2026-10-06,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00390,2026-10-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00391,2026-10-06,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00392,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00393,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00394,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00394,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00395,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00396,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00396,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00397,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00398,2026-10-09,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00399,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00399,2026-10-09,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00400,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00400,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00401,2026-10-09,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00402,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00402,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00403,2026-10-09,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00403,2026-10-09,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00403,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00404,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00404,2026-10-09,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00404,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00405,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00405,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00405,2026-10-09,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00406,2026-10-09,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00407,2026-10-09,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00407,2026-10-09,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00408,2026-10-09,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00408,2026-10-09,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00409,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00410,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00410,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00410,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00411,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00411,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00412,2026-10-13,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00413,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00414,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00415,2026-10-13,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00416,2026-10-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00417,2026-10-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00417,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00417,2026-10-13,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00418,2026-10-13,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00419,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00420,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00421,2026-10-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00421,2026-10-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00422,2026-10-13,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00422,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00423,2026-10-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00424,2026-10-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00424,2026-10-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00424,2026-10-13,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00425,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00426,2026-10-16,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00427,2026-10-16,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00428,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00429,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00430,2026-10-16,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00430,2026-10-16,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00430,2026-10-16,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00431,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00432,2026-10-16,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00433,2026-10-16,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00434,2026-10-16,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00435,2026-10-16,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00435,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00436,2026-10-16,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00437,2026-10-16,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00438,2026-10-16,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00438,2026-10-16,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00439,2026-10-16,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00440,2026-10-16,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00441,2026-10-16,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00442,2026-10-16,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00443,2026-10-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00443,2026-10-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00444,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00445,2026-10-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00446,2026-10-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00446,2026-10-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00447,2026-10-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00448,2026-10-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00449,2026-10-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00449,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00450,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00450,2026-10-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00451,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00451,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00452,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00453,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00454,2026-10-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00454,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00455,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00456,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00457,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00458,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00459,2026-10-20,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00459,2026-10-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00459,2026-10-20,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00460,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00460,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00460,2026-10-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00461,2026-10-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00462,2026-10-20,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00462,2026-10-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00463,2026-10-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00464,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00465,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00465,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00466,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00467,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00468,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00468,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00469,2026-10-23,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00470,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00471,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00471,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00472,2026-10-23,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00472,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00472,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00473,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00474,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00475,2026-10-23,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00476,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00477,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00477,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00478,2026-10-23,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00479,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00479,2026-10-23,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00480,2026-10-23,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00481,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00482,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00483,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00484,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00484,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00485,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00486,2026-10-23,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00487,2026-10-23,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00487,2026-10-23,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00487,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00488,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00488,2026-10-23,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00489,2026-10-23,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00489,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00489,2026-10-23,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00490,2026-10-23,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00491,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00492,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00493,2026-10-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00493,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00494,2026-10-27,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00494,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00495,2026-10-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00496,2026-10-27,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00496,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00496,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00497,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00497,2026-10-27,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00498,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00499,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00500,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00500,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00501,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00502,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00503,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00503,2026-10-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00504,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00504,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00505,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00506,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00507,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00507,2026-10-27,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00508,2026-10-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00509,2026-10-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00509,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00509,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00510,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00511,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00512,2026-10-27,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00513,2026-10-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00513,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00514,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00514,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00514,2026-10-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00515,2026-10-30,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00516,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00516,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00517,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00517,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00518,2026-10-30,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00518,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00519,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00520,2026-10-30,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00520,2026-10-30,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00521,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00521,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00522,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00523,2026-10-30,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00524,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00525,2026-10-30,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00525,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00526,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00526,2026-10-30,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00527,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00528,2026-10-30,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00528,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00529,2026-10-30,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00530,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00531,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00532,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00532,2026-10-30,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00533,2026-10-30,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00534,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00535,2026-11-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00535,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00536,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00536,2026-11-03,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00536,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00537,2026-11-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00537,2026-11-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00538,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00538,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00539,2026-11-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00539,2026-11-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00539,2026-11-03,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00540,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00541,2026-11-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00542,2026-11-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00542,2026-11-03,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00542,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00543,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00544,2026-11-03,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00545,2026-11-03,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00546,2026-11-03,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00547,2026-11-03,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00548,2026-11-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00549,2026-11-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00549,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00550,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00551,2026-11-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00551,2026-11-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00551,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00552,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00553,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00553,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00553,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00554,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00554,2026-11-06,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00554,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00555,2026-11-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00556,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00556,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00557,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00558,2026-11-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00558,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00558,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00559,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00559,2026-11-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00560,2026-11-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00561,2026-11-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00562,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00562,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00562,2026-11-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00563,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00564,2026-11-06,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00564,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00564,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00565,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00566,2026-11-06,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00567,2026-11-06,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00567,2026-11-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00568,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00569,2026-11-06,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00569,2026-11-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00570,2026-11-06,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00570,2026-11-06,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00571,2026-11-06,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00572,2026-11-06,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00573,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00574,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00574,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00575,2026-11-10,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00576,2026-11-10,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00577,2026-11-10,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00578,2026-11-10,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00579,2026-11-10,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00580,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00581,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00582,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00583,2026-11-10,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00584,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00584,2026-11-10,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00585,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00586,2026-11-10,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00587,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00588,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00589,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00590,2026-11-10,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00591,2026-11-10,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00591,2026-11-10,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00592,2026-11-10,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00592,2026-11-10,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00593,2026-11-10,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00594,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00595,2026-11-10,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00596,2026-11-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00596,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00597,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00598,2026-11-13,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00599,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00600,2026-11-13,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00601,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00602,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00603,2026-11-13,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00604,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00605,2026-11-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00605,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00606,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00607,2026-11-13,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00607,2026-11-13,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00607,2026-11-13,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00608,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00609,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00610,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00610,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00611,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00611,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00612,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00613,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00614,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00615,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00616,2026-11-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00616,2026-11-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00617,2026-11-13,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00618,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00619,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00620,2026-11-13,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00620,2026-11-13,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00621,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00622,2026-11-13,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00623,2026-11-13,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00624,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00624,2026-11-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00624,2026-11-17,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00625,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00626,2026-11-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00627,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00627,2026-11-17,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00628,2026-11-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00629,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00630,2026-11-17,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00630,2026-11-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00631,2026-11-17,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00632,2026-11-17,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00633,2026-11-17,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00634,2026-11-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00635,2026-11-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00636,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00637,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00637,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00638,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00639,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00640,2026-11-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00641,2026-11-17,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00642,2026-11-17,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00643,2026-11-17,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00643,2026-11-17,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00643,2026-11-17,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00644,2026-11-17,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00645,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00645,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00646,2026-11-17,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00647,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00648,2026-11-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00648,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00648,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00649,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00649,2026-11-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00649,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00650,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00651,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00652,2026-11-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00652,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00652,2026-11-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00653,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00653,2026-11-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00654,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00654,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00654,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00655,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00655,2026-11-20,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00656,2026-11-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00657,2026-11-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00658,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00658,2026-11-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00658,2026-11-20,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00659,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00660,2026-11-20,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00660,2026-11-20,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00661,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00662,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00662,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00663,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00664,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00665,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00666,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00667,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00668,2026-11-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00668,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00669,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00670,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00671,2026-11-20,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00671,2026-11-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00672,2026-11-20,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00672,2026-11-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00672,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00673,2026-11-20,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00674,2026-11-20,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00674,2026-11-20,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00675,2026-11-24,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00676,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00677,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00677,2026-11-24,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00677,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00678,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00679,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00680,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00680,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00681,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00682,2026-11-24,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00683,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00684,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00684,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00685,2026-11-24,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00686,2026-11-24,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00686,2026-11-24,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00687,2026-11-24,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00687,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00688,2026-11-24,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00689,2026-11-24,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00690,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00691,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00691,2026-11-24,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00691,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00692,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00693,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00694,2026-11-24,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00695,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00696,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00696,2026-11-27,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00697,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00698,2026-11-27,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00699,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00699,2026-11-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00700,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00701,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00701,2026-11-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00702,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00702,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00703,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00704,2026-11-27,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00705,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00706,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00706,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00707,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00707,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00707,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00708,2026-11-27,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00709,2026-11-27,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00710,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00710,2026-11-27,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00711,2026-11-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00712,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00712,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00713,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00713,2026-11-27,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00714,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00714,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00715,2026-11-27,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00716,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00717,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00718,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00719,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00719,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00720,2026-11-27,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00721,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00722,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00722,2026-11-27,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00723,2026-11-27,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00724,2026-12-01,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00724,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00725,2026-12-01,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00725,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00726,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00727,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00727,2026-12-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00728,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00729,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00730,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00731,2026-12-01,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00732,2026-12-01,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00732,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00732,2026-12-01,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00733,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00733,2026-12-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00734,2026-12-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00734,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00735,2026-12-01,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00735,2026-12-01,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00736,2026-12-01,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00737,2026-12-01,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00737,2026-12-01,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00738,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00739,2026-12-01,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00740,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00740,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00740,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00741,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00742,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00742,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00742,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00743,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00744,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00745,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00746,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00747,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00748,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00749,2026-12-04,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00750,2026-12-04,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00751,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00751,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00752,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00752,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00752,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00753,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00753,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00753,2026-12-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00754,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00754,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00755,2026-12-04,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00755,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00756,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00756,2026-12-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00756,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00757,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00758,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00759,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00760,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00760,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00761,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00762,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00762,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00763,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00763,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00763,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00764,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00764,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00764,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00765,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00765,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00766,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00766,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00767,2026-12-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00767,2026-12-04,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00768,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00768,2026-12-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00769,2026-12-04,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00769,2026-12-04,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00770,2026-12-04,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00771,2026-12-04,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00771,2026-12-04,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00771,2026-12-04,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00772,2026-12-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00773,2026-12-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00773,2026-12-08,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00774,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00775,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00775,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00776,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00777,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00778,2026-12-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00779,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00780,2026-12-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00780,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00781,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00781,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00781,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00782,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00783,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00783,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00784,2026-12-08,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00785,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00786,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00786,2026-12-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00787,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00788,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00788,2026-12-08,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00789,2026-12-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00790,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00790,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00791,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00792,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00792,2026-12-08,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00793,2026-12-08,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00793,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00794,2026-12-08,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00795,2026-12-08,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00796,2026-12-08,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00797,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00797,2026-12-11,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00798,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00799,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00799,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00800,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00801,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00801,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00801,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00802,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00803,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00803,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00804,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00805,2026-12-11,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00805,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00805,2026-12-11,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00806,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00806,2026-12-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00807,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00808,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00809,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00809,2026-12-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00809,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00810,2026-12-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00810,2026-12-11,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00811,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00812,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00813,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00813,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00814,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00815,2026-12-11,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00816,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00817,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00818,2026-12-11,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00819,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00820,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00820,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00820,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00821,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00822,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00823,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00824,2026-12-11,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00825,2026-12-11,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00825,2026-12-11,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00825,2026-12-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00826,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00827,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00828,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00829,2026-12-11,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00830,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00830,2026-12-11,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00831,2026-12-11,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00832,2026-12-15,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00832,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00832,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00833,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00833,2026-12-15,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00834,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00834,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00835,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00836,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00837,2026-12-15,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00837,2026-12-15,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00838,2026-12-15,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00839,2026-12-15,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00840,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00841,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00842,2026-12-15,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00843,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00844,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00844,2026-12-15,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00844,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00845,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00846,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00847,2026-12-15,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00848,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00848,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00848,2026-12-15,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00849,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00850,2026-12-15,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00850,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00851,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00851,2026-12-15,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00852,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00853,2026-12-15,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00853,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00854,2026-12-15,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00854,2026-12-15,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00855,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00856,2026-12-15,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00856,2026-12-15,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00856,2026-12-15,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00857,2026-12-15,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00858,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00859,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00859,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00860,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00861,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00862,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00862,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00863,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00864,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00864,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00865,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00865,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00866,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00867,2026-12-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00868,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00868,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00869,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00870,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00871,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00872,2026-12-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00872,2026-12-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00873,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00874,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00875,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00875,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00876,2026-12-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00876,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00877,2026-12-18,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00878,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00878,2026-12-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00878,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00879,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00880,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00881,2026-12-18,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00882,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00883,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00884,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00884,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00885,2026-12-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00886,2026-12-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00886,2026-12-18,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00887,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00888,2026-12-18,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00889,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00890,2026-12-18,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00891,2026-12-18,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00891,2026-12-18,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00892,2026-12-18,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00893,2026-12-18,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00894,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00894,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00895,2026-12-22,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00896,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00897,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00897,2026-12-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00898,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00898,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00898,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00899,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00900,2026-12-22,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00901,2026-12-22,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00902,2026-12-22,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00902,2026-12-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00903,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00904,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00904,2026-12-22,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00905,2026-12-22,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00906,2026-12-22,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00906,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00907,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00908,2026-12-22,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00908,2026-12-22,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00908,2026-12-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00909,2026-12-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00909,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00910,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00911,2026-12-22,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00912,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00913,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00914,2026-12-22,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00915,2026-12-22,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00916,2026-12-22,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00917,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00918,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00918,2026-12-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00918,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00919,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00920,2026-12-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00921,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00922,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00923,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00924,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00924,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00924,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00925,2026-12-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00925,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00926,2026-12-25,kitcafe,Kit café,2,39.00,78.00,24.00,sim
+P00927,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00928,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00929,2026-12-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00930,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00931,2026-12-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00931,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00931,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00932,2026-12-25,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00932,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00933,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00934,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00934,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00934,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00935,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00935,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00936,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00937,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00937,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00937,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00938,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00939,2026-12-25,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00940,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00940,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00941,2026-12-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00942,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00942,2026-12-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00943,2026-12-25,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00943,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00944,2026-12-25,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00944,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00945,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00945,2026-12-25,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00946,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00947,2026-12-25,intenso,Brownie Intenso sem adição de açúcar,2,15.00,30.00,9.00,sim
+P00948,2026-12-29,geleia,Geleia caseira de morango sem açúcar 150ml,2,28.00,56.00,18.00,sim
+P00948,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00949,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00950,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00951,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00952,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00952,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00952,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00953,2026-12-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00953,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00954,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,2,18.00,36.00,11.60,sim
+P00954,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00954,2026-12-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00955,2026-12-29,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00956,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00957,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00957,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00958,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00959,2026-12-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim
+P00959,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00960,2026-12-29,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00960,2026-12-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00961,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00962,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00963,2026-12-29,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00964,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00965,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00965,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00966,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00967,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00967,2026-12-29,geleia,Geleia caseira de morango sem açúcar 150ml,1,28.00,28.00,9.00,sim
+P00967,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00968,2026-12-29,intenso,Brownie Intenso sem adição de açúcar,1,15.00,15.00,4.50,sim
+P00968,2026-12-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00969,2026-12-29,kitcafe,Kit café,1,39.00,39.00,12.00,sim
+P00970,2026-12-29,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00971,2026-12-29,kit4,Kit 4 brownies,2,59.00,118.00,35.00,sim
+P00971,2026-12-29,castanhas,Brownie Castanhas sem adição de açúcar,1,18.00,18.00,5.80,sim
+P00972,2026-12-29,degustacao,Degustação 1+1,2,29.00,58.00,18.40,sim
+P00973,2026-12-29,degustacao,Degustação 1+1,1,29.00,29.00,9.20,sim
+P00973,2026-12-29,kit4,Kit 4 brownies,1,59.00,59.00,17.50,sim

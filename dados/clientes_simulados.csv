@@ -1,0 +1,651 @@
+cliente_id,nome_simulado,canal,bairro_ou_local,origem,treina,data_cadastro,simulado
+C0001,Cliente simulada 001,Americana,Centro,KaBuM!,sim,2026-08-27,sim
+C0002,Cliente simulada 002,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-17,sim
+C0003,Cliente simulada 003,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-09,sim
+C0004,Cliente simulada 004,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-29,sim
+C0005,Cliente simulada 005,Americana,Centro,Parceria fitness,sim,2026-11-17,sim
+C0006,Cliente simulada 006,Americana,Jardim da Paz,Parceria fitness,sim,2026-07-02,sim
+C0007,Cliente simulada 007,Americana,Vila Frezzarin,WhatsApp,sim,2026-09-10,sim
+C0008,Cliente simulada 008,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-27,sim
+C0009,Cliente simulada 009,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-30,sim
+C0010,Cliente simulada 010,Americana,Jardim São Paulo,Instagram,não informado,2026-11-15,sim
+C0011,Cliente simulada 011,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-21,sim
+C0012,Cliente simulada 012,Americana,Parque Universitário,Parceria fitness,sim,2026-07-18,sim
+C0013,Cliente simulada 013,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-13,sim
+C0014,Cliente simulada 014,Americana,Cidade Jardim,Instagram,não informado,2026-09-10,sim
+C0015,Cliente simulada 015,Americana,Parque Universitário,Indicação,sim,2026-09-29,sim
+C0016,Cliente simulada 016,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-19,sim
+C0017,Cliente simulada 017,Americana,Vila Frezzarin,Parceria fitness,sim,2026-08-11,sim
+C0018,Cliente simulada 018,Americana,Jardim São Paulo,Parceria fitness,sim,2026-09-22,sim
+C0019,Cliente simulada 019,Americana,Centro,Indicação,sim,2026-09-19,sim
+C0020,Cliente simulada 020,Americana,Jardim Girassol,Indicação,sim,2026-08-24,sim
+C0021,Cliente simulada 021,Americana,Vila Belvedere,WhatsApp,sim,2026-09-06,sim
+C0022,Cliente simulada 022,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-27,sim
+C0023,Cliente simulada 023,Americana,Vila Belvedere,KaBuM!,sim,2026-08-05,sim
+C0024,Cliente simulada 024,Americana,Jardim Girassol,Instagram,sim,2026-08-09,sim
+C0025,Cliente simulada 025,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-07,sim
+C0026,Cliente simulada 026,Americana,Jardim da Paz,Parceria fitness,sim,2026-11-19,sim
+C0027,Cliente simulada 027,Americana,Centro,Instagram,sim,2026-09-26,sim
+C0028,Cliente simulada 028,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-10,sim
+C0029,Cliente simulada 029,Americana,Jardim São Paulo,Parceria fitness,sim,2026-11-07,sim
+C0030,Cliente simulada 030,Americana,Jardim São Paulo,Parceria fitness,sim,2026-08-09,sim
+C0031,Cliente simulada 031,Americana,Vila Frezzarin,Parceria fitness,sim,2026-09-21,sim
+C0032,Cliente simulada 032,Americana,Jardim Girassol,KaBuM!,sim,2026-08-31,sim
+C0033,Cliente simulada 033,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-22,sim
+C0034,Cliente simulada 034,Americana,Jardim Girassol,Parceria fitness,sim,2026-08-02,sim
+C0035,Cliente simulada 035,Americana,Vila Frezzarin,KaBuM!,não informado,2026-08-24,sim
+C0036,Cliente simulada 036,Americana,Cidade Jardim,KaBuM!,não informado,2026-10-04,sim
+C0037,Cliente simulada 037,Americana,Jardim da Paz,Instagram,sim,2026-08-27,sim
+C0038,Cliente simulada 038,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-28,sim
+C0039,Cliente simulada 039,Americana,Cidade Jardim,Instagram,sim,2026-07-16,sim
+C0040,Cliente simulada 040,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-23,sim
+C0041,Cliente simulada 041,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-10,sim
+C0042,Cliente simulada 042,Americana,Cidade Jardim,Parceria fitness,sim,2026-11-24,sim
+C0043,Cliente simulada 043,Americana,Cidade Jardim,WhatsApp,não informado,2026-08-18,sim
+C0044,Cliente simulada 044,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-29,sim
+C0045,Cliente simulada 045,Americana,Jardim da Paz,Instagram,sim,2026-07-16,sim
+C0046,Cliente simulada 046,Americana,Parque Universitário,Instagram,sim,2026-08-19,sim
+C0047,Cliente simulada 047,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-05,sim
+C0048,Cliente simulada 048,Americana,Jardim São Paulo,WhatsApp,sim,2026-07-20,sim
+C0049,Cliente simulada 049,Americana,Jardim Girassol,Instagram,sim,2026-07-24,sim
+C0050,Cliente simulada 050,Americana,Cidade Jardim,Indicação,não informado,2026-11-02,sim
+C0051,Cliente simulada 051,Americana,Vila Belvedere,Instagram,sim,2026-10-06,sim
+C0052,Cliente simulada 052,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-06,sim
+C0053,Cliente simulada 053,Americana,Jardim da Paz,KaBuM!,não informado,2026-11-20,sim
+C0054,Cliente simulada 054,Americana,Jardim da Paz,Indicação,sim,2026-09-14,sim
+C0055,Cliente simulada 055,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-26,sim
+C0056,Cliente simulada 056,Americana,Centro,KaBuM!,sim,2026-07-13,sim
+C0057,Cliente simulada 057,Americana,Vila Frezzarin,Instagram,sim,2026-08-17,sim
+C0058,Cliente simulada 058,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-30,sim
+C0059,Cliente simulada 059,Americana,Cidade Jardim,Parceria fitness,sim,2026-07-21,sim
+C0060,Cliente simulada 060,Americana,Parque Universitário,KaBuM!,sim,2026-09-19,sim
+C0061,Cliente simulada 061,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-03,sim
+C0062,Cliente simulada 062,Americana,Jardim São Paulo,WhatsApp,sim,2026-07-19,sim
+C0063,Cliente simulada 063,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-19,sim
+C0064,Cliente simulada 064,Americana,Jardim São Paulo,Indicação,sim,2026-07-18,sim
+C0065,Cliente simulada 065,Americana,Parque Universitário,KaBuM!,sim,2026-10-21,sim
+C0066,Cliente simulada 066,Americana,Jardim São Paulo,Parceria fitness,sim,2026-11-19,sim
+C0067,Cliente simulada 067,Americana,Jardim Girassol,Indicação,sim,2026-07-30,sim
+C0068,Cliente simulada 068,Americana,Vila Frezzarin,KaBuM!,sim,2026-08-23,sim
+C0069,Cliente simulada 069,Americana,Cidade Jardim,KaBuM!,não informado,2026-09-03,sim
+C0070,Cliente simulada 070,Americana,Centro,Instagram,não informado,2026-09-09,sim
+C0071,Cliente simulada 071,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-03,sim
+C0072,Cliente simulada 072,Americana,Jardim São Paulo,Indicação,não informado,2026-11-19,sim
+C0073,Cliente simulada 073,Americana,Centro,Instagram,sim,2026-08-08,sim
+C0074,Cliente simulada 074,Americana,Parque Universitário,Parceria fitness,sim,2026-10-19,sim
+C0075,Cliente simulada 075,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-02,sim
+C0076,Cliente simulada 076,Americana,Centro,KaBuM!,sim,2026-09-02,sim
+C0077,Cliente simulada 077,Americana,Parque Universitário,Parceria fitness,não informado,2026-08-09,sim
+C0078,Cliente simulada 078,Americana,Cidade Jardim,Indicação,sim,2026-10-14,sim
+C0079,Cliente simulada 079,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-14,sim
+C0080,Cliente simulada 080,Americana,Cidade Jardim,KaBuM!,sim,2026-07-28,sim
+C0081,Cliente simulada 081,Americana,Centro,WhatsApp,sim,2026-08-21,sim
+C0082,Cliente simulada 082,Americana,Jardim da Paz,KaBuM!,sim,2026-08-28,sim
+C0083,Cliente simulada 083,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-11,sim
+C0084,Cliente simulada 084,Americana,Jardim Girassol,KaBuM!,sim,2026-11-08,sim
+C0085,Cliente simulada 085,Americana,Parque Universitário,Instagram,sim,2026-09-05,sim
+C0086,Cliente simulada 086,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-10,sim
+C0087,Cliente simulada 087,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-27,sim
+C0088,Cliente simulada 088,Americana,Parque Universitário,WhatsApp,sim,2026-10-07,sim
+C0089,Cliente simulada 089,Americana,Cidade Jardim,KaBuM!,sim,2026-10-20,sim
+C0090,Cliente simulada 090,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-02,sim
+C0091,Cliente simulada 091,Americana,Parque Universitário,Parceria fitness,sim,2026-08-01,sim
+C0092,Cliente simulada 092,Americana,Jardim São Paulo,Parceria fitness,sim,2026-10-13,sim
+C0093,Cliente simulada 093,Americana,Jardim São Paulo,Parceria fitness,sim,2026-08-19,sim
+C0094,Cliente simulada 094,Americana,Vila Belvedere,Indicação,sim,2026-10-12,sim
+C0095,Cliente simulada 095,Americana,Centro,KaBuM!,sim,2026-08-23,sim
+C0096,Cliente simulada 096,Americana,Parque Universitário,WhatsApp,não informado,2026-10-22,sim
+C0097,Cliente simulada 097,Americana,Jardim da Paz,Indicação,sim,2026-09-11,sim
+C0098,Cliente simulada 098,Americana,Parque Universitário,Instagram,sim,2026-09-18,sim
+C0099,Cliente simulada 099,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-07,sim
+C0100,Cliente simulada 100,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-30,sim
+C0101,Cliente simulada 101,Americana,Jardim Girassol,WhatsApp,não informado,2026-11-25,sim
+C0102,Cliente simulada 102,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-04,sim
+C0103,Cliente simulada 103,Americana,Vila Frezzarin,Instagram,sim,2026-10-17,sim
+C0104,Cliente simulada 104,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-13,sim
+C0105,Cliente simulada 105,Americana,Jardim Girassol,WhatsApp,sim,2026-10-27,sim
+C0106,Cliente simulada 106,Americana,Parque Universitário,WhatsApp,não informado,2026-11-18,sim
+C0107,Cliente simulada 107,Americana,Vila Frezzarin,WhatsApp,não informado,2026-09-05,sim
+C0108,Cliente simulada 108,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-08-31,sim
+C0109,Cliente simulada 109,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-12,sim
+C0110,Cliente simulada 110,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-20,sim
+C0111,Cliente simulada 111,Americana,Jardim Girassol,Indicação,sim,2026-08-29,sim
+C0112,Cliente simulada 112,Americana,Vila Frezzarin,Indicação,sim,2026-10-15,sim
+C0113,Cliente simulada 113,Americana,Jardim da Paz,WhatsApp,sim,2026-08-22,sim
+C0114,Cliente simulada 114,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-25,sim
+C0115,Cliente simulada 115,Americana,Centro,KaBuM!,sim,2026-10-08,sim
+C0116,Cliente simulada 116,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-02,sim
+C0117,Cliente simulada 117,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-02,sim
+C0118,Cliente simulada 118,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-12,sim
+C0119,Cliente simulada 119,Americana,Jardim da Paz,Indicação,sim,2026-10-09,sim
+C0120,Cliente simulada 120,Americana,Centro,Instagram,não informado,2026-08-04,sim
+C0121,Cliente simulada 121,Americana,Vila Frezzarin,Instagram,sim,2026-10-06,sim
+C0122,Cliente simulada 122,Americana,Jardim da Paz,KaBuM!,sim,2026-10-06,sim
+C0123,Cliente simulada 123,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-03,sim
+C0124,Cliente simulada 124,Americana,Jardim da Paz,Instagram,sim,2026-09-28,sim
+C0125,Cliente simulada 125,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-11,sim
+C0126,Cliente simulada 126,Americana,Cidade Jardim,Indicação,sim,2026-08-09,sim
+C0127,Cliente simulada 127,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-30,sim
+C0128,Cliente simulada 128,Americana,Cidade Jardim,WhatsApp,sim,2026-10-03,sim
+C0129,Cliente simulada 129,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-11,sim
+C0130,Cliente simulada 130,Americana,Jardim Girassol,Parceria fitness,sim,2026-09-18,sim
+C0131,Cliente simulada 131,Americana,Vila Belvedere,WhatsApp,sim,2026-07-20,sim
+C0132,Cliente simulada 132,Americana,Cidade Jardim,Instagram,sim,2026-07-31,sim
+C0133,Cliente simulada 133,Americana,Centro,KaBuM!,não informado,2026-10-03,sim
+C0134,Cliente simulada 134,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-04,sim
+C0135,Cliente simulada 135,Americana,Jardim da Paz,Instagram,não informado,2026-10-01,sim
+C0136,Cliente simulada 136,Americana,Jardim da Paz,Indicação,não informado,2026-08-15,sim
+C0137,Cliente simulada 137,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-10-28,sim
+C0138,Cliente simulada 138,Americana,Jardim São Paulo,KaBuM!,sim,2026-07-23,sim
+C0139,Cliente simulada 139,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-01,sim
+C0140,Cliente simulada 140,Americana,Vila Belvedere,KaBuM!,sim,2026-11-04,sim
+C0141,Cliente simulada 141,Americana,Vila Frezzarin,WhatsApp,sim,2026-09-29,sim
+C0142,Cliente simulada 142,Americana,Parque Universitário,KaBuM!,sim,2026-11-20,sim
+C0143,Cliente simulada 143,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-22,sim
+C0144,Cliente simulada 144,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-03,sim
+C0145,Cliente simulada 145,Americana,Cidade Jardim,WhatsApp,não informado,2026-10-23,sim
+C0146,Cliente simulada 146,Americana,Jardim Girassol,KaBuM!,sim,2026-10-12,sim
+C0147,Cliente simulada 147,Americana,Jardim São Paulo,Parceria fitness,sim,2026-10-30,sim
+C0148,Cliente simulada 148,Americana,Parque Universitário,WhatsApp,sim,2026-09-29,sim
+C0149,Cliente simulada 149,Americana,Jardim São Paulo,KaBuM!,sim,2026-08-29,sim
+C0150,Cliente simulada 150,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-19,sim
+C0151,Cliente simulada 151,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-19,sim
+C0152,Cliente simulada 152,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-09,sim
+C0153,Cliente simulada 153,Americana,Jardim São Paulo,Instagram,sim,2026-09-14,sim
+C0154,Cliente simulada 154,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-16,sim
+C0155,Cliente simulada 155,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-09,sim
+C0156,Cliente simulada 156,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-19,sim
+C0157,Cliente simulada 157,Americana,Vila Frezzarin,WhatsApp,sim,2026-07-04,sim
+C0158,Cliente simulada 158,Americana,Jardim da Paz,WhatsApp,não informado,2026-09-26,sim
+C0159,Cliente simulada 159,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-03,sim
+C0160,Cliente simulada 160,Americana,Jardim da Paz,Instagram,sim,2026-10-11,sim
+C0161,Cliente simulada 161,Americana,Centro,Indicação,sim,2026-11-22,sim
+C0162,Cliente simulada 162,Americana,Jardim Girassol,Indicação,sim,2026-11-20,sim
+C0163,Cliente simulada 163,Americana,Cidade Jardim,Parceria fitness,não informado,2026-10-24,sim
+C0164,Cliente simulada 164,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-09-17,sim
+C0165,Cliente simulada 165,Americana,Centro,Parceria fitness,sim,2026-08-23,sim
+C0166,Cliente simulada 166,Americana,Jardim São Paulo,Instagram,sim,2026-08-31,sim
+C0167,Cliente simulada 167,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-10,sim
+C0168,Cliente simulada 168,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-29,sim
+C0169,Cliente simulada 169,Americana,Cidade Jardim,KaBuM!,sim,2026-10-25,sim
+C0170,Cliente simulada 170,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-06,sim
+C0171,Cliente simulada 171,Americana,Cidade Jardim,WhatsApp,sim,2026-11-17,sim
+C0172,Cliente simulada 172,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-07,sim
+C0173,Cliente simulada 173,Americana,Jardim Girassol,Instagram,sim,2026-09-17,sim
+C0174,Cliente simulada 174,Americana,Jardim São Paulo,WhatsApp,sim,2026-10-28,sim
+C0175,Cliente simulada 175,Americana,Vila Belvedere,KaBuM!,não informado,2026-10-21,sim
+C0176,Cliente simulada 176,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-19,sim
+C0177,Cliente simulada 177,Americana,Jardim São Paulo,Instagram,sim,2026-08-28,sim
+C0178,Cliente simulada 178,Americana,Centro,KaBuM!,sim,2026-08-14,sim
+C0179,Cliente simulada 179,Americana,Jardim da Paz,KaBuM!,sim,2026-11-27,sim
+C0180,Cliente simulada 180,Americana,Jardim da Paz,Instagram,não informado,2026-09-28,sim
+C0181,Cliente simulada 181,Americana,Parque Universitário,Instagram,sim,2026-09-23,sim
+C0182,Cliente simulada 182,Americana,Jardim da Paz,KaBuM!,não informado,2026-11-18,sim
+C0183,Cliente simulada 183,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-19,sim
+C0184,Cliente simulada 184,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-12,sim
+C0185,Cliente simulada 185,Americana,Centro,Parceria fitness,não informado,2026-10-14,sim
+C0186,Cliente simulada 186,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-05,sim
+C0187,Cliente simulada 187,Americana,Centro,Indicação,sim,2026-11-18,sim
+C0188,Cliente simulada 188,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-21,sim
+C0189,Cliente simulada 189,Americana,Jardim da Paz,Instagram,sim,2026-08-31,sim
+C0190,Cliente simulada 190,Americana,Jardim São Paulo,Parceria fitness,sim,2026-11-19,sim
+C0191,Cliente simulada 191,Americana,Cidade Jardim,Instagram,não informado,2026-07-31,sim
+C0192,Cliente simulada 192,Americana,Vila Frezzarin,WhatsApp,sim,2026-11-08,sim
+C0193,Cliente simulada 193,Americana,Vila Belvedere,WhatsApp,não informado,2026-09-01,sim
+C0194,Cliente simulada 194,Americana,Vila Frezzarin,WhatsApp,sim,2026-11-08,sim
+C0195,Cliente simulada 195,Americana,Vila Frezzarin,Instagram,sim,2026-10-15,sim
+C0196,Cliente simulada 196,Americana,Jardim São Paulo,Instagram,sim,2026-09-15,sim
+C0197,Cliente simulada 197,Americana,Jardim da Paz,Indicação,não informado,2026-11-15,sim
+C0198,Cliente simulada 198,Americana,Parque Universitário,Parceria fitness,não informado,2026-10-25,sim
+C0199,Cliente simulada 199,Americana,Cidade Jardim,Indicação,não informado,2026-08-29,sim
+C0200,Cliente simulada 200,Americana,Vila Belvedere,Instagram,sim,2026-10-30,sim
+C0201,Cliente simulada 201,Americana,Vila Belvedere,WhatsApp,sim,2026-11-04,sim
+C0202,Cliente simulada 202,Americana,Vila Frezzarin,Parceria fitness,sim,2026-07-26,sim
+C0203,Cliente simulada 203,Americana,Jardim da Paz,Instagram,não informado,2026-07-04,sim
+C0204,Cliente simulada 204,Americana,Vila Belvedere,Indicação,sim,2026-10-29,sim
+C0205,Cliente simulada 205,Americana,Jardim São Paulo,KaBuM!,não informado,2026-07-21,sim
+C0206,Cliente simulada 206,Americana,Vila Belvedere,KaBuM!,não informado,2026-11-16,sim
+C0207,Cliente simulada 207,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-30,sim
+C0208,Cliente simulada 208,Americana,Jardim São Paulo,Indicação,sim,2026-10-20,sim
+C0209,Cliente simulada 209,Americana,Jardim Girassol,WhatsApp,sim,2026-09-15,sim
+C0210,Cliente simulada 210,Americana,Centro,KaBuM!,sim,2026-09-14,sim
+C0211,Cliente simulada 211,Americana,Vila Belvedere,Indicação,sim,2026-11-13,sim
+C0212,Cliente simulada 212,Americana,Vila Frezzarin,Indicação,sim,2026-07-21,sim
+C0213,Cliente simulada 213,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-05,sim
+C0214,Cliente simulada 214,Americana,Vila Frezzarin,Indicação,não informado,2026-09-04,sim
+C0215,Cliente simulada 215,Americana,Centro,WhatsApp,sim,2026-11-17,sim
+C0216,Cliente simulada 216,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-27,sim
+C0217,Cliente simulada 217,Americana,Jardim São Paulo,WhatsApp,sim,2026-10-25,sim
+C0218,Cliente simulada 218,Americana,Cidade Jardim,WhatsApp,não informado,2026-07-28,sim
+C0219,Cliente simulada 219,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-25,sim
+C0220,Cliente simulada 220,Americana,Jardim São Paulo,Instagram,não informado,2026-09-09,sim
+C0221,Cliente simulada 221,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-05,sim
+C0222,Cliente simulada 222,Americana,Jardim São Paulo,Indicação,sim,2026-08-26,sim
+C0223,Cliente simulada 223,Americana,Jardim São Paulo,Indicação,sim,2026-07-11,sim
+C0224,Cliente simulada 224,Americana,Jardim da Paz,Instagram,sim,2026-08-03,sim
+C0225,Cliente simulada 225,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-22,sim
+C0226,Cliente simulada 226,Americana,Vila Frezzarin,Indicação,sim,2026-11-16,sim
+C0227,Cliente simulada 227,Americana,Parque Universitário,Parceria fitness,sim,2026-08-12,sim
+C0228,Cliente simulada 228,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-14,sim
+C0229,Cliente simulada 229,Americana,Parque Universitário,Instagram,não informado,2026-07-20,sim
+C0230,Cliente simulada 230,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-10,sim
+C0231,Cliente simulada 231,Americana,Parque Universitário,Instagram,não informado,2026-07-04,sim
+C0232,Cliente simulada 232,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-25,sim
+C0233,Cliente simulada 233,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-10-04,sim
+C0234,Cliente simulada 234,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-29,sim
+C0235,Cliente simulada 235,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-26,sim
+C0236,Cliente simulada 236,Americana,Jardim da Paz,KaBuM!,não informado,2026-07-30,sim
+C0237,Cliente simulada 237,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-16,sim
+C0238,Cliente simulada 238,Americana,Jardim Girassol,Instagram,sim,2026-11-15,sim
+C0239,Cliente simulada 239,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-03,sim
+C0240,Cliente simulada 240,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-15,sim
+C0241,Cliente simulada 241,Americana,Jardim da Paz,Parceria fitness,não informado,2026-09-10,sim
+C0242,Cliente simulada 242,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-25,sim
+C0243,Cliente simulada 243,Americana,Cidade Jardim,KaBuM!,sim,2026-10-03,sim
+C0244,Cliente simulada 244,Americana,Parque Universitário,Instagram,não informado,2026-09-09,sim
+C0245,Cliente simulada 245,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-25,sim
+C0246,Cliente simulada 246,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-06,sim
+C0247,Cliente simulada 247,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-01,sim
+C0248,Cliente simulada 248,Americana,Cidade Jardim,Instagram,sim,2026-11-28,sim
+C0249,Cliente simulada 249,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-23,sim
+C0250,Cliente simulada 250,Americana,Centro,KaBuM!,sim,2026-08-03,sim
+C0251,Cliente simulada 251,Americana,Vila Frezzarin,Instagram,sim,2026-08-03,sim
+C0252,Cliente simulada 252,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-28,sim
+C0253,Cliente simulada 253,Americana,Vila Frezzarin,KaBuM!,sim,2026-08-02,sim
+C0254,Cliente simulada 254,Americana,Jardim Girassol,Instagram,não informado,2026-10-23,sim
+C0255,Cliente simulada 255,Americana,Jardim Girassol,WhatsApp,sim,2026-07-12,sim
+C0256,Cliente simulada 256,Americana,Jardim São Paulo,WhatsApp,sim,2026-07-16,sim
+C0257,Cliente simulada 257,Americana,Vila Belvedere,WhatsApp,sim,2026-11-03,sim
+C0258,Cliente simulada 258,Americana,Jardim da Paz,Instagram,sim,2026-09-21,sim
+C0259,Cliente simulada 259,Americana,Jardim Girassol,Indicação,sim,2026-11-27,sim
+C0260,Cliente simulada 260,Americana,Parque Universitário,WhatsApp,sim,2026-10-25,sim
+C0261,Cliente simulada 261,Americana,Vila Belvedere,Instagram,sim,2026-11-19,sim
+C0262,Cliente simulada 262,Americana,Cidade Jardim,WhatsApp,não informado,2026-08-28,sim
+C0263,Cliente simulada 263,Americana,Jardim da Paz,WhatsApp,não informado,2026-07-25,sim
+C0264,Cliente simulada 264,Americana,Parque Universitário,KaBuM!,sim,2026-08-09,sim
+C0265,Cliente simulada 265,Americana,Jardim da Paz,Instagram,sim,2026-07-22,sim
+C0266,Cliente simulada 266,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-04,sim
+C0267,Cliente simulada 267,Americana,Centro,Parceria fitness,sim,2026-08-01,sim
+C0268,Cliente simulada 268,Americana,Vila Belvedere,Instagram,sim,2026-09-18,sim
+C0269,Cliente simulada 269,Americana,Cidade Jardim,Indicação,não informado,2026-08-27,sim
+C0270,Cliente simulada 270,Americana,Parque Universitário,Parceria fitness,sim,2026-07-30,sim
+C0271,Cliente simulada 271,Americana,Cidade Jardim,WhatsApp,sim,2026-09-07,sim
+C0272,Cliente simulada 272,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-18,sim
+C0273,Cliente simulada 273,Americana,Parque Universitário,Instagram,sim,2026-08-06,sim
+C0274,Cliente simulada 274,Americana,Vila Belvedere,Instagram,sim,2026-07-08,sim
+C0275,Cliente simulada 275,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-05,sim
+C0276,Cliente simulada 276,Americana,Parque Universitário,Indicação,sim,2026-09-18,sim
+C0277,Cliente simulada 277,Americana,Jardim Girassol,Instagram,sim,2026-08-10,sim
+C0278,Cliente simulada 278,Americana,Centro,Instagram,sim,2026-10-22,sim
+C0279,Cliente simulada 279,Americana,Jardim da Paz,Parceria fitness,não informado,2026-10-15,sim
+C0280,Cliente simulada 280,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-27,sim
+C0281,Cliente simulada 281,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-11-12,sim
+C0282,Cliente simulada 282,Americana,Centro,Indicação,não informado,2026-07-15,sim
+C0283,Cliente simulada 283,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-24,sim
+C0284,Cliente simulada 284,Americana,Jardim São Paulo,KaBuM!,sim,2026-07-31,sim
+C0285,Cliente simulada 285,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-14,sim
+C0286,Cliente simulada 286,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-06,sim
+C0287,Cliente simulada 287,Americana,Parque Universitário,Instagram,não informado,2026-07-11,sim
+C0288,Cliente simulada 288,Americana,Jardim da Paz,Instagram,sim,2026-11-25,sim
+C0289,Cliente simulada 289,Americana,Vila Belvedere,WhatsApp,sim,2026-07-30,sim
+C0290,Cliente simulada 290,Americana,Parque Universitário,Indicação,não informado,2026-10-01,sim
+C0291,Cliente simulada 291,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-01,sim
+C0292,Cliente simulada 292,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-10,sim
+C0293,Cliente simulada 293,Americana,Parque Universitário,Indicação,sim,2026-08-13,sim
+C0294,Cliente simulada 294,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-13,sim
+C0295,Cliente simulada 295,Americana,Parque Universitário,KaBuM!,sim,2026-08-30,sim
+C0296,Cliente simulada 296,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-20,sim
+C0297,Cliente simulada 297,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-20,sim
+C0298,Cliente simulada 298,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-27,sim
+C0299,Cliente simulada 299,Americana,Jardim da Paz,Parceria fitness,sim,2026-09-19,sim
+C0300,Cliente simulada 300,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-29,sim
+C0301,Cliente simulada 301,Americana,Jardim São Paulo,KaBuM!,sim,2026-09-29,sim
+C0302,Cliente simulada 302,Americana,Jardim São Paulo,WhatsApp,não informado,2026-07-10,sim
+C0303,Cliente simulada 303,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-20,sim
+C0304,Cliente simulada 304,Americana,Jardim Girassol,Parceria fitness,não informado,2026-10-27,sim
+C0305,Cliente simulada 305,Americana,Centro,WhatsApp,sim,2026-09-21,sim
+C0306,Cliente simulada 306,Americana,Vila Frezzarin,Instagram,não informado,2026-07-27,sim
+C0307,Cliente simulada 307,Americana,Parque Universitário,Instagram,sim,2026-07-11,sim
+C0308,Cliente simulada 308,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-21,sim
+C0309,Cliente simulada 309,Americana,Vila Frezzarin,KaBuM!,sim,2026-09-11,sim
+C0310,Cliente simulada 310,Americana,Parque Universitário,Parceria fitness,sim,2026-09-24,sim
+C0311,Cliente simulada 311,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-20,sim
+C0312,Cliente simulada 312,Americana,Jardim São Paulo,KaBuM!,sim,2026-09-24,sim
+C0313,Cliente simulada 313,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-28,sim
+C0314,Cliente simulada 314,Americana,Vila Belvedere,Indicação,sim,2026-09-18,sim
+C0315,Cliente simulada 315,Americana,Parque Universitário,Indicação,sim,2026-10-17,sim
+C0316,Cliente simulada 316,Americana,Centro,KaBuM!,sim,2026-08-16,sim
+C0317,Cliente simulada 317,Americana,Parque Universitário,WhatsApp,sim,2026-08-27,sim
+C0318,Cliente simulada 318,Americana,Vila Frezzarin,Instagram,sim,2026-07-26,sim
+C0319,Cliente simulada 319,Americana,Centro,KaBuM!,sim,2026-10-05,sim
+C0320,Cliente simulada 320,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-12,sim
+C0321,Cliente simulada 321,Americana,Centro,WhatsApp,sim,2026-08-30,sim
+C0322,Cliente simulada 322,Americana,Jardim São Paulo,WhatsApp,sim,2026-11-14,sim
+C0323,Cliente simulada 323,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-19,sim
+C0324,Cliente simulada 324,Americana,Jardim da Paz,WhatsApp,sim,2026-10-06,sim
+C0325,Cliente simulada 325,Americana,Vila Belvedere,Indicação,sim,2026-08-05,sim
+C0326,Cliente simulada 326,Americana,Centro,WhatsApp,sim,2026-11-19,sim
+C0327,Cliente simulada 327,Americana,Jardim Girassol,KaBuM!,sim,2026-08-11,sim
+C0328,Cliente simulada 328,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-20,sim
+C0329,Cliente simulada 329,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-24,sim
+C0330,Cliente simulada 330,Americana,Centro,WhatsApp,sim,2026-10-10,sim
+C0331,Cliente simulada 331,Americana,Cidade Jardim,WhatsApp,sim,2026-10-04,sim
+C0332,Cliente simulada 332,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-26,sim
+C0333,Cliente simulada 333,Americana,Parque Universitário,Indicação,sim,2026-07-10,sim
+C0334,Cliente simulada 334,Americana,Jardim da Paz,Indicação,não informado,2026-10-23,sim
+C0335,Cliente simulada 335,Americana,Jardim Girassol,Instagram,sim,2026-08-25,sim
+C0336,Cliente simulada 336,Americana,Vila Belvedere,Instagram,sim,2026-08-30,sim
+C0337,Cliente simulada 337,Americana,Centro,Indicação,não informado,2026-10-26,sim
+C0338,Cliente simulada 338,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-15,sim
+C0339,Cliente simulada 339,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-06,sim
+C0340,Cliente simulada 340,Americana,Centro,Parceria fitness,sim,2026-08-31,sim
+C0341,Cliente simulada 341,Americana,Vila Frezzarin,Instagram,sim,2026-07-18,sim
+C0342,Cliente simulada 342,Americana,Centro,WhatsApp,não informado,2026-07-12,sim
+C0343,Cliente simulada 343,Americana,Parque Universitário,KaBuM!,sim,2026-09-30,sim
+C0344,Cliente simulada 344,Americana,Parque Universitário,Indicação,sim,2026-11-26,sim
+C0345,Cliente simulada 345,Americana,Parque Universitário,Indicação,sim,2026-09-29,sim
+C0346,Cliente simulada 346,Americana,Vila Frezzarin,WhatsApp,não informado,2026-08-16,sim
+C0347,Cliente simulada 347,Americana,Jardim Girassol,WhatsApp,sim,2026-09-14,sim
+C0348,Cliente simulada 348,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-11,sim
+C0349,Cliente simulada 349,Americana,Jardim São Paulo,Parceria fitness,não informado,2026-11-17,sim
+C0350,Cliente simulada 350,Americana,Centro,Indicação,sim,2026-09-30,sim
+C0351,Cliente simulada 351,Americana,Centro,KaBuM!,sim,2026-08-01,sim
+C0352,Cliente simulada 352,Americana,Vila Belvedere,WhatsApp,não informado,2026-10-07,sim
+C0353,Cliente simulada 353,Americana,Vila Frezzarin,WhatsApp,não informado,2026-10-03,sim
+C0354,Cliente simulada 354,Americana,Jardim São Paulo,Instagram,não informado,2026-07-21,sim
+C0355,Cliente simulada 355,Americana,Vila Frezzarin,Parceria fitness,sim,2026-09-21,sim
+C0356,Cliente simulada 356,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-14,sim
+C0357,Cliente simulada 357,Americana,Vila Belvedere,Indicação,não informado,2026-09-28,sim
+C0358,Cliente simulada 358,Americana,Parque Universitário,Parceria fitness,não informado,2026-09-09,sim
+C0359,Cliente simulada 359,Americana,Centro,Instagram,não informado,2026-10-02,sim
+C0360,Cliente simulada 360,Americana,Vila Frezzarin,Instagram,sim,2026-10-21,sim
+C0361,Cliente simulada 361,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-30,sim
+C0362,Cliente simulada 362,Americana,Parque Universitário,KaBuM!,não informado,2026-11-23,sim
+C0363,Cliente simulada 363,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-24,sim
+C0364,Cliente simulada 364,Americana,Parque Universitário,WhatsApp,sim,2026-11-24,sim
+C0365,Cliente simulada 365,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-10,sim
+C0366,Cliente simulada 366,Americana,Jardim São Paulo,Indicação,sim,2026-07-07,sim
+C0367,Cliente simulada 367,Americana,Jardim da Paz,Parceria fitness,não informado,2026-11-21,sim
+C0368,Cliente simulada 368,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-23,sim
+C0369,Cliente simulada 369,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-03,sim
+C0370,Cliente simulada 370,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-19,sim
+C0371,Cliente simulada 371,Americana,Jardim da Paz,Instagram,sim,2026-09-27,sim
+C0372,Cliente simulada 372,Americana,Jardim São Paulo,KaBuM!,sim,2026-08-14,sim
+C0373,Cliente simulada 373,Americana,Cidade Jardim,Instagram,sim,2026-08-05,sim
+C0374,Cliente simulada 374,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-07,sim
+C0375,Cliente simulada 375,Americana,Parque Universitário,WhatsApp,sim,2026-07-23,sim
+C0376,Cliente simulada 376,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-31,sim
+C0377,Cliente simulada 377,Americana,Vila Belvedere,Parceria fitness,sim,2026-08-02,sim
+C0378,Cliente simulada 378,Americana,Jardim Girassol,WhatsApp,não informado,2026-11-10,sim
+C0379,Cliente simulada 379,Americana,Vila Frezzarin,Indicação,não informado,2026-11-06,sim
+C0380,Cliente simulada 380,Americana,Centro,Instagram,sim,2026-09-16,sim
+C0381,Cliente simulada 381,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-27,sim
+C0382,Cliente simulada 382,Americana,Jardim São Paulo,Instagram,sim,2026-08-20,sim
+C0383,Cliente simulada 383,Americana,Jardim São Paulo,Indicação,sim,2026-11-14,sim
+C0384,Cliente simulada 384,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-26,sim
+C0385,Cliente simulada 385,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-22,sim
+C0386,Cliente simulada 386,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-21,sim
+C0387,Cliente simulada 387,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-23,sim
+C0388,Cliente simulada 388,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-05,sim
+C0389,Cliente simulada 389,Americana,Jardim São Paulo,KaBuM!,não informado,2026-09-01,sim
+C0390,Cliente simulada 390,Americana,Vila Belvedere,KaBuM!,não informado,2026-07-19,sim
+C0391,Cliente simulada 391,Americana,Vila Frezzarin,WhatsApp,não informado,2026-11-01,sim
+C0392,Cliente simulada 392,Americana,Parque Universitário,Parceria fitness,sim,2026-09-19,sim
+C0393,Cliente simulada 393,Americana,Parque Universitário,KaBuM!,não informado,2026-08-03,sim
+C0394,Cliente simulada 394,Americana,Jardim Girassol,KaBuM!,sim,2026-10-28,sim
+C0395,Cliente simulada 395,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-02,sim
+C0396,Cliente simulada 396,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-13,sim
+C0397,Cliente simulada 397,Americana,Vila Belvedere,Indicação,sim,2026-09-22,sim
+C0398,Cliente simulada 398,Americana,Parque Universitário,Indicação,sim,2026-11-05,sim
+C0399,Cliente simulada 399,Americana,Jardim da Paz,WhatsApp,sim,2026-11-05,sim
+C0400,Cliente simulada 400,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-07,sim
+C0401,Cliente simulada 401,Americana,Cidade Jardim,Indicação,sim,2026-07-13,sim
+C0402,Cliente simulada 402,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-29,sim
+C0403,Cliente simulada 403,Americana,Centro,Instagram,não informado,2026-08-04,sim
+C0404,Cliente simulada 404,Americana,Parque Universitário,WhatsApp,sim,2026-07-12,sim
+C0405,Cliente simulada 405,Americana,Cidade Jardim,KaBuM!,sim,2026-07-19,sim
+C0406,Cliente simulada 406,Americana,Jardim da Paz,Parceria fitness,sim,2026-07-31,sim
+C0407,Cliente simulada 407,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-09,sim
+C0408,Cliente simulada 408,Americana,Parque Universitário,Parceria fitness,sim,2026-08-06,sim
+C0409,Cliente simulada 409,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-06,sim
+C0410,Cliente simulada 410,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-05,sim
+C0411,Cliente simulada 411,Americana,Jardim da Paz,Parceria fitness,não informado,2026-08-08,sim
+C0412,Cliente simulada 412,Americana,Vila Frezzarin,KaBuM!,sim,2026-08-11,sim
+C0413,Cliente simulada 413,Americana,Jardim São Paulo,Parceria fitness,sim,2026-11-07,sim
+C0414,Cliente simulada 414,Americana,Jardim da Paz,Parceria fitness,sim,2026-10-30,sim
+C0415,Cliente simulada 415,Americana,Parque Universitário,KaBuM!,sim,2026-10-15,sim
+C0416,Cliente simulada 416,Americana,Centro,Parceria fitness,não informado,2026-09-06,sim
+C0417,Cliente simulada 417,Americana,Cidade Jardim,Instagram,não informado,2026-08-13,sim
+C0418,Cliente simulada 418,Americana,Vila Belvedere,Indicação,sim,2026-07-09,sim
+C0419,Cliente simulada 419,Americana,Jardim Girassol,Indicação,sim,2026-10-21,sim
+C0420,Cliente simulada 420,Americana,Vila Frezzarin,WhatsApp,sim,2026-10-14,sim
+C0421,Cliente simulada 421,Americana,Jardim da Paz,Instagram,sim,2026-11-10,sim
+C0422,Cliente simulada 422,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-31,sim
+C0423,Cliente simulada 423,Americana,Parque Universitário,Indicação,não informado,2026-11-14,sim
+C0424,Cliente simulada 424,Americana,Parque Universitário,KaBuM!,não informado,2026-08-19,sim
+C0425,Cliente simulada 425,Americana,Jardim São Paulo,Parceria fitness,sim,2026-08-27,sim
+C0426,Cliente simulada 426,Americana,Jardim São Paulo,KaBuM!,sim,2026-11-03,sim
+C0427,Cliente simulada 427,Americana,Parque Universitário,Parceria fitness,sim,2026-09-12,sim
+C0428,Cliente simulada 428,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-10,sim
+C0429,Cliente simulada 429,Americana,Vila Frezzarin,KaBuM!,sim,2026-09-12,sim
+C0430,Cliente simulada 430,Americana,Jardim Girassol,KaBuM!,não informado,2026-09-04,sim
+C0431,Cliente simulada 431,Americana,Cidade Jardim,Indicação,sim,2026-11-21,sim
+C0432,Cliente simulada 432,Americana,Vila Frezzarin,Instagram,sim,2026-09-01,sim
+C0433,Cliente simulada 433,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-29,sim
+C0434,Cliente simulada 434,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-23,sim
+C0435,Cliente simulada 435,Americana,Jardim Girassol,Indicação,sim,2026-11-18,sim
+C0436,Cliente simulada 436,Americana,Vila Frezzarin,WhatsApp,não informado,2026-10-31,sim
+C0437,Cliente simulada 437,Americana,Jardim São Paulo,KaBuM!,sim,2026-07-16,sim
+C0438,Cliente simulada 438,Americana,Jardim Girassol,Parceria fitness,sim,2026-11-14,sim
+C0439,Cliente simulada 439,Americana,Centro,Indicação,não informado,2026-08-15,sim
+C0440,Cliente simulada 440,Americana,Centro,WhatsApp,não informado,2026-08-17,sim
+C0441,Cliente simulada 441,Americana,Jardim São Paulo,Instagram,sim,2026-09-15,sim
+C0442,Cliente simulada 442,Americana,Jardim Girassol,KaBuM!,sim,2026-10-25,sim
+C0443,Cliente simulada 443,Americana,Jardim da Paz,Indicação,não informado,2026-09-08,sim
+C0444,Cliente simulada 444,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-23,sim
+C0445,Cliente simulada 445,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-09-04,sim
+C0446,Cliente simulada 446,Americana,Centro,KaBuM!,sim,2026-11-23,sim
+C0447,Cliente simulada 447,Americana,Cidade Jardim,Indicação,não informado,2026-10-18,sim
+C0448,Cliente simulada 448,Americana,Jardim Girassol,WhatsApp,sim,2026-08-17,sim
+C0449,Cliente simulada 449,Americana,Jardim da Paz,KaBuM!,sim,2026-07-02,sim
+C0450,Cliente simulada 450,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-23,sim
+C0451,Cliente simulada 451,Americana,Parque Universitário,KaBuM!,sim,2026-09-05,sim
+C0452,Cliente simulada 452,Americana,Cidade Jardim,Instagram,sim,2026-10-28,sim
+C0453,Cliente simulada 453,Americana,Vila Belvedere,Parceria fitness,sim,2026-07-31,sim
+C0454,Cliente simulada 454,Americana,Jardim São Paulo,KaBuM!,sim,2026-08-26,sim
+C0455,Cliente simulada 455,Americana,Jardim da Paz,Indicação,não informado,2026-10-04,sim
+C0456,Cliente simulada 456,Americana,Jardim da Paz,Parceria fitness,sim,2026-09-02,sim
+C0457,Cliente simulada 457,Americana,Jardim Girassol,Parceria fitness,não informado,2026-11-13,sim
+C0458,Cliente simulada 458,Americana,Jardim Girassol,Parceria fitness,sim,2026-07-16,sim
+C0459,Cliente simulada 459,Americana,Cidade Jardim,Parceria fitness,sim,2026-08-12,sim
+C0460,Cliente simulada 460,Americana,Jardim da Paz,Instagram,sim,2026-11-27,sim
+C0461,Cliente simulada 461,Americana,Jardim da Paz,Instagram,não informado,2026-08-03,sim
+C0462,Cliente simulada 462,Americana,Jardim da Paz,Parceria fitness,sim,2026-11-21,sim
+C0463,Cliente simulada 463,Americana,Jardim São Paulo,Instagram,não informado,2026-09-04,sim
+C0464,Cliente simulada 464,Americana,Cidade Jardim,Parceria fitness,sim,2026-07-12,sim
+C0465,Cliente simulada 465,Americana,Jardim Girassol,Parceria fitness,sim,2026-07-18,sim
+C0466,Cliente simulada 466,Americana,Jardim da Paz,Instagram,sim,2026-10-13,sim
+C0467,Cliente simulada 467,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-16,sim
+C0468,Cliente simulada 468,Americana,Vila Belvedere,WhatsApp,não informado,2026-10-05,sim
+C0469,Cliente simulada 469,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-28,sim
+C0470,Cliente simulada 470,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-13,sim
+C0471,Cliente simulada 471,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-01,sim
+C0472,Cliente simulada 472,Americana,Jardim São Paulo,WhatsApp,não informado,2026-11-14,sim
+C0473,Cliente simulada 473,Americana,Cidade Jardim,Indicação,não informado,2026-09-27,sim
+C0474,Cliente simulada 474,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-29,sim
+C0475,Cliente simulada 475,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-05,sim
+C0476,Cliente simulada 476,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-26,sim
+C0477,Cliente simulada 477,Americana,Jardim da Paz,Parceria fitness,sim,2026-09-01,sim
+C0478,Cliente simulada 478,Americana,Vila Belvedere,WhatsApp,sim,2026-11-16,sim
+C0479,Cliente simulada 479,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-05,sim
+C0480,Cliente simulada 480,Americana,Jardim São Paulo,Indicação,sim,2026-11-25,sim
+C0481,Cliente simulada 481,Americana,Parque Universitário,Indicação,sim,2026-08-06,sim
+C0482,Cliente simulada 482,Americana,Cidade Jardim,WhatsApp,sim,2026-09-09,sim
+C0483,Cliente simulada 483,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-18,sim
+C0484,Cliente simulada 484,Americana,Centro,KaBuM!,não informado,2026-11-12,sim
+C0485,Cliente simulada 485,Americana,Vila Belvedere,WhatsApp,sim,2026-09-15,sim
+C0486,Cliente simulada 486,Americana,Jardim da Paz,Indicação,sim,2026-09-15,sim
+C0487,Cliente simulada 487,Americana,Vila Frezzarin,WhatsApp,sim,2026-11-21,sim
+C0488,Cliente simulada 488,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-08,sim
+C0489,Cliente simulada 489,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-23,sim
+C0490,Cliente simulada 490,Americana,Jardim da Paz,KaBuM!,sim,2026-11-15,sim
+C0491,Cliente simulada 491,Americana,Cidade Jardim,Instagram,sim,2026-10-05,sim
+C0492,Cliente simulada 492,Americana,Centro,Instagram,sim,2026-11-28,sim
+C0493,Cliente simulada 493,Americana,Cidade Jardim,WhatsApp,sim,2026-09-24,sim
+C0494,Cliente simulada 494,Americana,Centro,Indicação,sim,2026-07-31,sim
+C0495,Cliente simulada 495,Americana,Jardim da Paz,Indicação,sim,2026-10-10,sim
+C0496,Cliente simulada 496,Americana,Parque Universitário,KaBuM!,não informado,2026-10-28,sim
+C0497,Cliente simulada 497,Americana,Parque Universitário,KaBuM!,sim,2026-10-01,sim
+C0498,Cliente simulada 498,Americana,Jardim da Paz,WhatsApp,sim,2026-10-29,sim
+C0499,Cliente simulada 499,Americana,Parque Universitário,Indicação,sim,2026-09-19,sim
+C0500,Cliente simulada 500,Americana,Cidade Jardim,Indicação,sim,2026-09-05,sim
+C0501,Cliente simulada 501,Americana,Vila Belvedere,KaBuM!,sim,2026-08-20,sim
+C0502,Cliente simulada 502,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-05,sim
+C0503,Cliente simulada 503,Americana,Parque Universitário,KaBuM!,não informado,2026-11-03,sim
+C0504,Cliente simulada 504,Americana,Parque Universitário,Indicação,sim,2026-11-17,sim
+C0505,Cliente simulada 505,Americana,Centro,Parceria fitness,sim,2026-07-20,sim
+C0506,Cliente simulada 506,Americana,Centro,Instagram,não informado,2026-08-05,sim
+C0507,Cliente simulada 507,Americana,Cidade Jardim,Instagram,sim,2026-07-03,sim
+C0508,Cliente simulada 508,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-04,sim
+C0509,Cliente simulada 509,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-02,sim
+C0510,Cliente simulada 510,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-04,sim
+C0511,Cliente simulada 511,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-15,sim
+C0512,Cliente simulada 512,Americana,Centro,Parceria fitness,não informado,2026-08-15,sim
+C0513,Cliente simulada 513,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-12,sim
+C0514,Cliente simulada 514,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-12,sim
+C0515,Cliente simulada 515,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-07,sim
+C0516,Cliente simulada 516,Americana,Jardim Girassol,KaBuM!,não informado,2026-10-26,sim
+C0517,Cliente simulada 517,Americana,Cidade Jardim,KaBuM!,sim,2026-07-09,sim
+C0518,Cliente simulada 518,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-05,sim
+C0519,Cliente simulada 519,Americana,Centro,Instagram,sim,2026-07-22,sim
+C0520,Cliente simulada 520,Americana,Vila Belvedere,KaBuM!,sim,2026-11-13,sim
+C0521,Cliente simulada 521,Americana,Cidade Jardim,Indicação,não informado,2026-09-08,sim
+C0522,Cliente simulada 522,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-10,sim
+C0523,Cliente simulada 523,Americana,Centro,Indicação,sim,2026-07-05,sim
+C0524,Cliente simulada 524,Americana,Vila Frezzarin,WhatsApp,sim,2026-09-15,sim
+C0525,Cliente simulada 525,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-23,sim
+C0526,Cliente simulada 526,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-07,sim
+C0527,Cliente simulada 527,Americana,Vila Frezzarin,Instagram,sim,2026-07-14,sim
+C0528,Cliente simulada 528,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-20,sim
+C0529,Cliente simulada 529,Americana,Vila Belvedere,KaBuM!,sim,2026-09-08,sim
+C0530,Cliente simulada 530,Americana,Jardim da Paz,WhatsApp,sim,2026-09-30,sim
+C0531,Cliente simulada 531,Americana,Vila Belvedere,WhatsApp,sim,2026-11-27,sim
+C0532,Cliente simulada 532,Americana,Jardim Girassol,Parceria fitness,sim,2026-09-02,sim
+C0533,Cliente simulada 533,Americana,Jardim Girassol,KaBuM!,sim,2026-10-06,sim
+C0534,Cliente simulada 534,Americana,Vila Frezzarin,WhatsApp,sim,2026-10-01,sim
+C0535,Cliente simulada 535,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-17,sim
+C0536,Cliente simulada 536,Americana,Jardim São Paulo,Instagram,sim,2026-07-23,sim
+C0537,Cliente simulada 537,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-11-20,sim
+C0538,Cliente simulada 538,Americana,Vila Belvedere,Instagram,sim,2026-07-23,sim
+C0539,Cliente simulada 539,Americana,Jardim Girassol,Parceria fitness,sim,2026-10-07,sim
+C0540,Cliente simulada 540,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-08,sim
+C0541,Cliente simulada 541,Americana,Cidade Jardim,Parceria fitness,sim,2026-10-06,sim
+C0542,Cliente simulada 542,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-16,sim
+C0543,Cliente simulada 543,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-17,sim
+C0544,Cliente simulada 544,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-16,sim
+C0545,Cliente simulada 545,Americana,Jardim Girassol,KaBuM!,sim,2026-09-02,sim
+C0546,Cliente simulada 546,Americana,Jardim da Paz,Parceria fitness,sim,2026-10-26,sim
+C0547,Cliente simulada 547,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-02,sim
+C0548,Cliente simulada 548,Americana,Parque Universitário,Parceria fitness,não informado,2026-09-23,sim
+C0549,Cliente simulada 549,Americana,Vila Belvedere,Parceria fitness,sim,2026-09-15,sim
+C0550,Cliente simulada 550,Americana,Cidade Jardim,WhatsApp,sim,2026-08-15,sim
+C0551,Cliente simulada 551,Americana,Parque Universitário,KaBuM!,não informado,2026-11-25,sim
+C0552,Cliente simulada 552,Americana,Parque Universitário,WhatsApp,sim,2026-10-09,sim
+C0553,Cliente simulada 553,Americana,Cidade Jardim,Parceria fitness,sim,2026-11-18,sim
+C0554,Cliente simulada 554,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-23,sim
+C0555,Cliente simulada 555,Americana,Jardim São Paulo,Instagram,não informado,2026-11-05,sim
+C0556,Cliente simulada 556,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-31,sim
+C0557,Cliente simulada 557,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-17,sim
+C0558,Cliente simulada 558,Americana,Jardim Girassol,WhatsApp,não informado,2026-11-27,sim
+C0559,Cliente simulada 559,Americana,Vila Belvedere,Parceria fitness,sim,2026-10-01,sim
+C0560,Cliente simulada 560,Americana,Jardim Girassol,Instagram,sim,2026-09-29,sim
+C0561,Cliente simulada 561,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-22,sim
+C0562,Cliente simulada 562,Americana,Vila Belvedere,KaBuM!,não informado,2026-07-28,sim
+C0563,Cliente simulada 563,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-26,sim
+C0564,Cliente simulada 564,Americana,Cidade Jardim,WhatsApp,sim,2026-10-09,sim
+C0565,Cliente simulada 565,Americana,Vila Frezzarin,KaBuM!,sim,2026-11-01,sim
+C0566,Cliente simulada 566,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-22,sim
+C0567,Cliente simulada 567,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-28,sim
+C0568,Cliente simulada 568,Americana,Jardim da Paz,Indicação,não informado,2026-09-28,sim
+C0569,Cliente simulada 569,Americana,Jardim da Paz,WhatsApp,sim,2026-07-18,sim
+C0570,Cliente simulada 570,Americana,Jardim Girassol,Instagram,sim,2026-07-28,sim
+C0571,Cliente simulada 571,Americana,Vila Frezzarin,Indicação,sim,2026-11-19,sim
+C0572,Cliente simulada 572,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-27,sim
+C0573,Cliente simulada 573,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-08-17,sim
+C0574,Cliente simulada 574,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-10-10,sim
+C0575,Cliente simulada 575,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-24,sim
+C0576,Cliente simulada 576,Americana,Vila Belvedere,Instagram,sim,2026-08-22,sim
+C0577,Cliente simulada 577,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-25,sim
+C0578,Cliente simulada 578,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-02,sim
+C0579,Cliente simulada 579,Americana,Jardim da Paz,Instagram,sim,2026-11-03,sim
+C0580,Cliente simulada 580,Americana,Parque Universitário,Parceria fitness,não informado,2026-10-09,sim
+C0581,Cliente simulada 581,Americana,Parque Universitário,KaBuM!,não informado,2026-08-14,sim
+C0582,Cliente simulada 582,Americana,Jardim São Paulo,Parceria fitness,sim,2026-08-04,sim
+C0583,Cliente simulada 583,Americana,Cidade Jardim,KaBuM!,sim,2026-08-16,sim
+C0584,Cliente simulada 584,Americana,Vila Frezzarin,Parceria fitness,não informado,2026-10-16,sim
+C0585,Cliente simulada 585,Americana,Vila Belvedere,WhatsApp,sim,2026-11-02,sim
+C0586,Cliente simulada 586,Americana,Vila Frezzarin,Parceria fitness,sim,2026-11-03,sim
+C0587,Cliente simulada 587,Americana,Vila Frezzarin,KaBuM!,não informado,2026-07-14,sim
+C0588,Cliente simulada 588,Americana,Centro,WhatsApp,sim,2026-08-19,sim
+C0589,Cliente simulada 589,Americana,Jardim da Paz,WhatsApp,não informado,2026-10-15,sim
+C0590,Cliente simulada 590,Americana,Jardim da Paz,WhatsApp,sim,2026-07-22,sim
+C0591,Cliente simulada 591,Americana,Cidade Jardim,KaBuM!,sim,2026-09-09,sim
+C0592,Cliente simulada 592,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-13,sim
+C0593,Cliente simulada 593,Americana,Jardim da Paz,Parceria fitness,sim,2026-11-24,sim
+C0594,Cliente simulada 594,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-16,sim
+C0595,Cliente simulada 595,Americana,Centro,WhatsApp,sim,2026-10-17,sim
+C0596,Cliente simulada 596,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-15,sim
+C0597,Cliente simulada 597,Americana,Centro,WhatsApp,sim,2026-09-28,sim
+C0598,Cliente simulada 598,Americana,Jardim Girassol,WhatsApp,sim,2026-08-30,sim
+C0599,Cliente simulada 599,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-18,sim
+C0600,Cliente simulada 600,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-22,sim
+C0601,Cliente simulada 601,Americana,Centro,Parceria fitness,sim,2026-11-14,sim
+C0602,Cliente simulada 602,Americana,Vila Frezzarin,KaBuM!,sim,2026-09-13,sim
+C0603,Cliente simulada 603,Americana,Jardim Girassol,Indicação,não informado,2026-07-16,sim
+C0604,Cliente simulada 604,Americana,Vila Frezzarin,Indicação,sim,2026-08-07,sim
+C0605,Cliente simulada 605,Americana,Cidade Jardim,WhatsApp,não informado,2026-08-06,sim
+C0606,Cliente simulada 606,Americana,Jardim São Paulo,WhatsApp,não informado,2026-10-24,sim
+C0607,Cliente simulada 607,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-12,sim
+C0608,Cliente simulada 608,Americana,Jardim São Paulo,KaBuM!,não informado,2026-11-02,sim
+C0609,Cliente simulada 609,Americana,Centro,Instagram,não informado,2026-09-30,sim
+C0610,Cliente simulada 610,Americana,Vila Belvedere,Indicação,não informado,2026-08-24,sim
+C0611,Cliente simulada 611,Americana,Parque Universitário,KaBuM!,sim,2026-11-18,sim
+C0612,Cliente simulada 612,Americana,Jardim da Paz,KaBuM!,sim,2026-07-12,sim
+C0613,Cliente simulada 613,KaBuM!,KaBuM! Limeira,KaBuM!,não informado,2026-07-05,sim
+C0614,Cliente simulada 614,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-10-21,sim
+C0615,Cliente simulada 615,Americana,Vila Belvedere,Indicação,sim,2026-09-16,sim
+C0616,Cliente simulada 616,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-24,sim
+C0617,Cliente simulada 617,Americana,Jardim São Paulo,Instagram,sim,2026-08-12,sim
+C0618,Cliente simulada 618,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-29,sim
+C0619,Cliente simulada 619,Americana,Jardim Girassol,Instagram,sim,2026-08-24,sim
+C0620,Cliente simulada 620,Americana,Vila Frezzarin,Parceria fitness,sim,2026-11-10,sim
+C0621,Cliente simulada 621,Americana,Centro,Instagram,sim,2026-07-31,sim
+C0622,Cliente simulada 622,Americana,Vila Belvedere,Indicação,não informado,2026-07-19,sim
+C0623,Cliente simulada 623,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-27,sim
+C0624,Cliente simulada 624,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-09-15,sim
+C0625,Cliente simulada 625,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-06,sim
+C0626,Cliente simulada 626,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-12,sim
+C0627,Cliente simulada 627,Americana,Cidade Jardim,Indicação,não informado,2026-10-22,sim
+C0628,Cliente simulada 628,Americana,Jardim Girassol,Instagram,sim,2026-08-01,sim
+C0629,Cliente simulada 629,Americana,Vila Belvedere,KaBuM!,não informado,2026-09-19,sim
+C0630,Cliente simulada 630,Americana,Cidade Jardim,KaBuM!,sim,2026-09-02,sim
+C0631,Cliente simulada 631,Americana,Jardim São Paulo,Instagram,sim,2026-08-22,sim
+C0632,Cliente simulada 632,Americana,Cidade Jardim,WhatsApp,sim,2026-07-14,sim
+C0633,Cliente simulada 633,Americana,Cidade Jardim,WhatsApp,não informado,2026-07-29,sim
+C0634,Cliente simulada 634,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-11-13,sim
+C0635,Cliente simulada 635,Americana,Centro,KaBuM!,sim,2026-08-03,sim
+C0636,Cliente simulada 636,Americana,Vila Belvedere,KaBuM!,sim,2026-10-29,sim
+C0637,Cliente simulada 637,Americana,Jardim Girassol,Instagram,sim,2026-07-04,sim
+C0638,Cliente simulada 638,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-07-16,sim
+C0639,Cliente simulada 639,Americana,Vila Belvedere,Parceria fitness,sim,2026-11-06,sim
+C0640,Cliente simulada 640,Americana,Vila Belvedere,WhatsApp,sim,2026-11-15,sim
+C0641,Cliente simulada 641,Americana,Vila Frezzarin,KaBuM!,sim,2026-09-18,sim
+C0642,Cliente simulada 642,KaBuM!,KaBuM! Limeira,KaBuM!,sim,2026-08-09,sim
+C0643,Cliente simulada 643,Americana,Vila Belvedere,Parceria fitness,sim,2026-09-18,sim
+C0644,Cliente simulada 644,Americana,Cidade Jardim,Instagram,sim,2026-07-23,sim
+C0645,Cliente simulada 645,Americana,Jardim Girassol,WhatsApp,sim,2026-09-18,sim
+C0646,Cliente simulada 646,Americana,Vila Frezzarin,Instagram,sim,2026-08-05,sim
+C0647,Cliente simulada 647,Americana,Vila Frezzarin,WhatsApp,sim,2026-11-11,sim
+C0648,Cliente simulada 648,Americana,Jardim São Paulo,Indicação,sim,2026-08-02,sim
+C0649,Cliente simulada 649,Americana,Jardim São Paulo,Instagram,sim,2026-09-24,sim
+C0650,Cliente simulada 650,Americana,Jardim São Paulo,Parceria fitness,sim,2026-09-06,sim

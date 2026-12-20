@@ -1,0 +1,54 @@
+{
+  "periodo": "2026-07-01 a 2026-12-31 (SIMULADO)",
+  "fornadas": 52,
+  "clientes_simulados": 650,
+  "clientes_com_pedido": 471,
+  "pedidos": 973,
+  "itens": 1447,
+  "receita_simulada": 44521.0,
+  "margem_estimada_simulada": 30824.0,
+  "margem_pct": 69.2,
+  "ticket_medio": 45.76,
+  "recompra_pct_clientes_com_pedido": 55.2,
+  "pedidos_por_dia": {
+    "sexta": 533,
+    "terça": 440
+  },
+  "pedidos_por_canal": {
+    "KaBuM!": 299,
+    "Americana": 674
+  },
+  "unidades_por_produto": {
+    "intenso": 561,
+    "castanhas": 369,
+    "degustacao": 234,
+    "kit4": 221,
+    "kitcafe": 161,
+    "geleia": 120
+  },
+  "receita_por_produto": {
+    "kit4": 13039.0,
+    "intenso": 8415.0,
+    "degustacao": 6786.0,
+    "castanhas": 6642.0,
+    "kitcafe": 6279.0,
+    "geleia": 3360.0
+  },
+  "pedidos_por_mes": {
+    "2026-07": 81,
+    "2026-08": 122,
+    "2026-09": 146,
+    "2026-10": 184,
+    "2026-11": 190,
+    "2026-12": 250
+  },
+  "receita_por_mes": {
+    "2026-07": 3692.0,
+    "2026-08": 5172.0,
+    "2026-09": 6559.0,
+    "2026-10": 8479.0,
+    "2026-11": 8393.0,
+    "2026-12": 12226.0
+  },
+  "lucro_mensal_medio_estimado": 5137.33
+}
