@@ -7,10 +7,10 @@ Eu fiz esse sistema para estudar minha doceria, a Moriá (@moria.americana), com
 ## O que eu construí
 
 - `gerar_dados_simulados.py` — eu gero clientes, produtos, pedidos, itens e custos simulados, sempre do mesmo jeito.
-- `dados/` — meus CSVs simulados e `insights_simulados.json`.
+- `dados/` — meus dados simulados: `clientes_simulados.csv`, `produtos.csv`, `pedidos_simulados.csv`, `itens_pedido_simulados.csv`, `custos_fornada_simulados.csv` e `insights_simulados.json`.
 - `sql/01_schema_moria_databricks.sql` — eu crio o schema `workspace.moria` no Databricks.
 - `sql/02_analises.sql` — eu analiso ticket, recompra, margem, fornada e canal.
-- `analise_moria_simulada.ipynb` — meu notebook de análise.
+- `DECISOES.md` — minhas decisões e premissas da simulação.
 - `index.html` — meu painel terracota e creme com os resultados da simulação.
 
 ## O que eu aprendi simulando
